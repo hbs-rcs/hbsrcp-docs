@@ -185,7 +185,7 @@
 
 ## 💰 Costs & Billing
 
-All costs will be covered by DRFD and HBS IT through FY27 using a reimbursement model. Project sponsors will receive monthly bills for transparency, but are not being charged.
+All costs will be covered by DRFD and HBS IT through FY26 using a reimbursement model. Project sponsors will receive monthly bills for transparency, but are not being charged.
 
 ??? note "When does my project accrue costs (even though they're currently covered)?"
 
