@@ -1038,6 +1038,10 @@ Job complete</code></pre>
 </details>
 
 #### Running a Multi-Node Job
+
+!!! important inline end
+     Because of the high cost of the Lustre volume, this is turned off by default. If you need to run a multi-node job, when you start a new PCS launcher, you can select the checkbox "Enable FSx for Lustre scratch storage." 
+
 <details>
 <summary>Click to expand</summary>
 
