@@ -1039,8 +1039,9 @@ Job complete</code></pre>
 
 #### Running a Multi-Node Job
 
-!!! important inline end
-     Because of the high cost of the Lustre volume, this is turned off by default. If you need to run a multi-node job, when you start a new PCS launcher, you can select the checkbox "Enable FSx for Lustre scratch storage." 
+⚠️ **Important**
+
+Because the Lustre volume is costly, FSx for Lustre scratch storage is disabled by default. To run a multi-node job, select **Enable FSx for Lustre scratch storage** when starting a new PCS launcher. If you are transitioning batch scripts from the HBSGrid to RCP, please note that the multi-node job is **not** equivalent to job arrays on the cluster.
 
 <details>
 <summary>Click to expand</summary>
