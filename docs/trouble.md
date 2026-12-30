@@ -41,6 +41,6 @@ Globus can transfer entire folders. If the connection drops, the transfer can re
 - Keep your computer turned on and awake, and leave Globus Connect Personal running, until the transfer completes.
 - A VPN connection may be required. If you cannot connect to the collection, try connecting to the VPN or contact [RCS](mailto:research@hbs.edu).
 
-## If the transfer still does not work
+### If the transfer still does not work
 
 Check that Globus Connect Personal is running, that the data folder is listed as accessible, and that you selected the correct RCP collection and project folder. If you still run into issues, contact [RCS](mailto:research@hbs.edu) for help.
